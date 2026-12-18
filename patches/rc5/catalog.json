@@ -1,0 +1,468 @@
+{
+  "format": "xp386-catalog-1",
+  "target": "RC5 experimental component set",
+  "files": [
+    {
+      "name": "NTDLL.DLL",
+      "recipe": "patches/rc5/NTDLL.DLL.json",
+      "recipe_sha256": "103432318db7c232acc6655577b28b65d856720cd8edca38ec6902038c3337c1",
+      "input": {
+        "bytes": 706560,
+        "sha256": "85a2b403e1c8524681a538bb51b38f1fd55c6a1af110d41f2bf85673ae525a07"
+      },
+      "output": {
+        "bytes": 706560,
+        "sha256": "b1e34cbe3f8cbe26f5aa3cf2c46f42c2ec33cb2640c532724134d375beae06f3"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "HAL.DLL",
+      "recipe": "patches/rc5/HAL.DLL.json",
+      "recipe_sha256": "d564abf2363ec4dc2a99c33d12b5f4ea235d1861867212ee323abeae5f9460df",
+      "input": {
+        "bytes": 105344,
+        "sha256": "77263ad2c7b56ca964f6055a21a303bf7f031794a8ab27d251d9d2888fe5cfba"
+      },
+      "output": {
+        "bytes": 105344,
+        "sha256": "77263ad2c7b56ca964f6055a21a303bf7f031794a8ab27d251d9d2888fe5cfba"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "WIN32K.SYS",
+      "recipe": "patches/rc5/WIN32K.SYS.json",
+      "recipe_sha256": "537dbad95d0726cdaa2b44c2e4718578223473f199dadaa26e1ba5bef0c6a2cf",
+      "input": {
+        "bytes": 1845632,
+        "sha256": "09ce59531786345eaa7b3a18aba53c5c6a6278c7134525ba304082bad0dd25e0"
+      },
+      "output": {
+        "bytes": 1847680,
+        "sha256": "9893d7b7bd888049902a40bc6e9bdcb5303f20814f30d2873a9d4461f05fe2d1"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "ADVAPI32.DLL",
+      "recipe": "patches/rc5/ADVAPI32.DLL.json",
+      "recipe_sha256": "8a171dcd81e31267af139cd11e850b417b02a36b68c1f44a2b7137f0ecccda64",
+      "input": {
+        "bytes": 617472,
+        "sha256": "700325258ca7a2bc2d7aa6e3176194d21229bea76ea37beae117bbf87ce4ecd4"
+      },
+      "output": {
+        "bytes": 617984,
+        "sha256": "65085893c9aa898b5fb0d50cd870ab7da743ad9d1c8087bfed3d1f555955062b"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "CRYPT32.DLL",
+      "recipe": "patches/rc5/CRYPT32.DLL.json",
+      "recipe_sha256": "deaa9915fa61adeff97f04c0f3367d135f9f9b93f81f3eff1013369805061f7b",
+      "input": {
+        "bytes": 599040,
+        "sha256": "6a4478f0344243427206ac99047675083e05673acfe9b037b5fa471bcf4694d8"
+      },
+      "output": {
+        "bytes": 599552,
+        "sha256": "12d8c44bd6958423f92ca60f29928401a3c62ffd2ede5c8cb96ff26f97dd6893"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "WINTRUST.DLL",
+      "recipe": "patches/rc5/WINTRUST.DLL.json",
+      "recipe_sha256": "2746643d16091396bb519bbd8694c567d6f8fcf2e02ebdfc4b516e5e50155df5",
+      "input": {
+        "bytes": 176640,
+        "sha256": "0d47359062dd32a7cca3ea6e9716491e149698827d5e65a80579dd88ed0ffba4"
+      },
+      "output": {
+        "bytes": 177152,
+        "sha256": "906990b2658f215e48cf18f0dd5e8206bd07cbe420917479e1d2d170ffb79674"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "SAMLIB.DLL",
+      "recipe": "patches/rc5/SAMLIB.DLL.json",
+      "recipe_sha256": "67243b1f65424bb72a6c429e4cc5e1eee5e5b5e3c659c164a82ec2b908070738",
+      "input": {
+        "bytes": 64000,
+        "sha256": "1947b2b19f2d0c690ec880b5a92f88903d78c6bb6ee47261b3d744b5a863d562"
+      },
+      "output": {
+        "bytes": 64512,
+        "sha256": "34648ecc9727854a528185f42dc71d1aa4b2ae6ad6075b60e6e3dc0eddd1f627"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "KSECDD.SYS",
+      "recipe": "patches/rc5/KSECDD.SYS.json",
+      "recipe_sha256": "01b6fb4195945410498d30879ff5b8e04a864e4142aef129b28ee2ca5376e94e",
+      "input": {
+        "bytes": 92288,
+        "sha256": "fe90589415bdb3ba482d3ebe1a87a7bf1429791e8f18bcb66bf8874631cc8b2c"
+      },
+      "output": {
+        "bytes": 94848,
+        "sha256": "8c9e38abc1613f50c940998f9eeaee2af26990194be1f05c5fa5674173a2b2ec"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "RSAENH.DLL",
+      "recipe": "patches/rc5/RSAENH.DLL.json",
+      "recipe_sha256": "e84fe37ef0795a209e58f0cb398bbd7657fb4a06583173cc3317d17045a895a8",
+      "input": {
+        "bytes": 208384,
+        "sha256": "eeb1fa90db44c821b371d5f7c323b4f88e843107bba16da2acb124d6a848b257"
+      },
+      "output": {
+        "bytes": 208384,
+        "sha256": "eeb1fa90db44c821b371d5f7c323b4f88e843107bba16da2acb124d6a848b257"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "FIPS.SYS",
+      "recipe": "patches/rc5/FIPS.SYS.json",
+      "recipe_sha256": "c2e49210c72c43426c830fbccafa98b1c734d342364775a7a63ba1fa219aa006",
+      "input": {
+        "bytes": 44544,
+        "sha256": "4c94ef009d778be0bdf8f812f026b96f91f641be30aa2531427a5e63dbd280da"
+      },
+      "output": {
+        "bytes": 44544,
+        "sha256": "4c94ef009d778be0bdf8f812f026b96f91f641be30aa2531427a5e63dbd280da"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "INPORT.SYS",
+      "recipe": "patches/rc5/INPORT.SYS.json",
+      "recipe_sha256": "5f624148052d9f15148816e84c144f4f094ebeaf844fe57869a7cdc1c48ee4f1",
+      "input": {
+        "bytes": 13056,
+        "sha256": "a394a7562cc7f958a5508ad7bb1713d7a90c29770eca9d673a9696a02f220ee8"
+      },
+      "output": {
+        "bytes": 13056,
+        "sha256": "a394a7562cc7f958a5508ad7bb1713d7a90c29770eca9d673a9696a02f220ee8"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "SERMOUSE.SYS",
+      "recipe": "patches/rc5/SERMOUSE.SYS.json",
+      "recipe_sha256": "a0d0f77cf8d519ba3c2c0599720de6424a45dbe9e273a03ce19a0c1aaf424186",
+      "input": {
+        "bytes": 17664,
+        "sha256": "11c35df2daebe949873b3b5534b9ab0cf293127870af483ece40dd8d719fc536"
+      },
+      "output": {
+        "bytes": 17664,
+        "sha256": "11c35df2daebe949873b3b5534b9ab0cf293127870af483ece40dd8d719fc536"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "KERNEL32.DLL",
+      "recipe": "patches/rc5/KERNEL32.DLL.json",
+      "recipe_sha256": "21edaff5b8138bbc815224933a34474d8a0fbc5870f13eccf9f9442093c3100c",
+      "input": {
+        "bytes": 989696,
+        "sha256": "f4ce4ae026c4da40619ec7a846eb65747d84c5ed88a77c425f545fffd53f1973"
+      },
+      "output": {
+        "bytes": 989696,
+        "sha256": "f4ce4ae026c4da40619ec7a846eb65747d84c5ed88a77c425f545fffd53f1973"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "NTLDR",
+      "recipe": "patches/rc5/NTLDR.json",
+      "recipe_sha256": "7c10293e22bb9cb49fbc1b3a2bc517a9a1c693253d0e1b82c80908dade30e702",
+      "input": {
+        "bytes": 250048,
+        "sha256": "644335c778eed2c2acb701657fb337cef93bde486650878d3c6ebc2ac4d4a447"
+      },
+      "output": {
+        "bytes": 250048,
+        "sha256": "644335c778eed2c2acb701657fb337cef93bde486650878d3c6ebc2ac4d4a447"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "NTDETECT.COM",
+      "recipe": "patches/rc5/NTDETECT.COM.json",
+      "recipe_sha256": "ccff73674a805e1245843ca093bf024ad42c0855d774345999fc8b88c11382e2",
+      "input": {
+        "bytes": 47564,
+        "sha256": "8f7186a71684dd114e89cc908ed9400192bc3a47fb288cce4c5c27d0f5d3afa4"
+      },
+      "output": {
+        "bytes": 47564,
+        "sha256": "8f7186a71684dd114e89cc908ed9400192bc3a47fb288cce4c5c27d0f5d3afa4"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "NTOSKRNL.EXE",
+      "recipe": "patches/rc5/NTOSKRNL.EXE.json",
+      "recipe_sha256": "6df080697fdcbf3d8623b78f750cbca5fa834c3ea6fbaae533b36c285a381b6f",
+      "input": {
+        "bytes": 2188928,
+        "sha256": "2859cd42a8bee36e1b33f20f8d28e17ba2a96b342dea7d3a919a3ac6ac82ed2a"
+      },
+      "output": {
+        "bytes": 11677696,
+        "sha256": "72705736c9843c9b0473aae5925081a93f055e112974c6d332020bf2750141e2"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "NTKRNLMP.EXE",
+      "recipe": "patches/rc5/NTKRNLMP.EXE.json",
+      "recipe_sha256": "f977b7c39fdf4376ba7a891ad719a3087dd702a90e382f6a409ab62e6c48008e",
+      "input": {
+        "bytes": 2188928,
+        "sha256": "2859cd42a8bee36e1b33f20f8d28e17ba2a96b342dea7d3a919a3ac6ac82ed2a"
+      },
+      "output": {
+        "bytes": 11677696,
+        "sha256": "72705736c9843c9b0473aae5925081a93f055e112974c6d332020bf2750141e2"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "DMIO.SYS",
+      "recipe": "patches/rc5/DMIO.SYS.json",
+      "recipe_sha256": "1baa1c96ac22877d4c9800c56d92203a930a4d1ebb37bf99345cffd9c2e5005b",
+      "input": {
+        "bytes": 153344,
+        "sha256": "a73cb323b7a6410c3d3f258bf204e716adf8c84c9e4f6562c57ab73daed8ccde"
+      },
+      "output": {
+        "bytes": 161024,
+        "sha256": "71781d7c5af93900f4e2380cede63bbdec27634daeecf41381e339c562554f88"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "FASTFAT.SYS",
+      "recipe": "patches/rc5/FASTFAT.SYS.json",
+      "recipe_sha256": "f758c4c46ad20dda999068156178d689da00e4469455dfa3bb9e43008d5e7539",
+      "input": {
+        "bytes": 143744,
+        "sha256": "e6909db836af679b4f4d62c7396d6c82769cc7abb8c919c2aabfe934fce268f6"
+      },
+      "output": {
+        "bytes": 152576,
+        "sha256": "ea226dd590cd59f9abf307762cd7e9c2c1c4353baa277ec2b5b5a493e1125929"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "NDIS.SYS",
+      "recipe": "patches/rc5/NDIS.SYS.json",
+      "recipe_sha256": "ad4c947dcc154e41719ad92192249c89662027cdca827da84833f226b1b73bba",
+      "input": {
+        "bytes": 182656,
+        "sha256": "fe0dcb728471465b39a42a7511f4133021fba5df88f88bcb5fe2ff34cfd713f9"
+      },
+      "output": {
+        "bytes": 190720,
+        "sha256": "ae66cb802d191125c7921b9de0d44218e22bcfedbb4831c213964b7fe12f79fe"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "PSCHED.SYS",
+      "recipe": "patches/rc5/PSCHED.SYS.json",
+      "recipe_sha256": "1c712592f4c03071db762d2bac1575ed42534af20abee28d6cc6f22ee53bc333",
+      "input": {
+        "bytes": 69120,
+        "sha256": "35473a1be25ac289474090eb0806ac6b3035dc33d1f3df97a14bf1e361ac6ac3"
+      },
+      "output": {
+        "bytes": 72704,
+        "sha256": "36a57f03fd6ee8ce599d93a4db4c3f37526b4d9d33353a09266090ff1f5df616"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "RASL2TP.SYS",
+      "recipe": "patches/rc5/RASL2TP.SYS.json",
+      "recipe_sha256": "c2a8987bcb5ae74fd5cf572a9cdb793bb52be5f6b94bc9e63a835abda6848206",
+      "input": {
+        "bytes": 51328,
+        "sha256": "eae0a412a2b0f68919c32a96b3a08cc1a06585e4998819f5c9051745f63ff5ad"
+      },
+      "output": {
+        "bytes": 54784,
+        "sha256": "ed942b06bbd56559846b3eff162d6c2a7407c8f48620453b285da6e5bfc970f5"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "SCSIPORT.SYS",
+      "recipe": "patches/rc5/SCSIPORT.SYS.json",
+      "recipe_sha256": "c0ea46662c0955199222a87fb73169556cfa2b175a7c65293aa266a3dd5afacd",
+      "input": {
+        "bytes": 96384,
+        "sha256": "6c19806c00ce1178044845c1dd02562ff2fa0552aaa284115d7f151676ba52fc"
+      },
+      "output": {
+        "bytes": 101760,
+        "sha256": "5072949652aa8e7b6658f557456c6976f0298fb5fe78e29cc5d1f0bbc540fb85"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "TXTSETUP.SIF",
+      "recipe": "patches/rc5/TXTSETUP.SIF.json",
+      "recipe_sha256": "39e7ccd072966e7ae1035a4636c6690714119a4b14da854c9cbb5778c8dfead5",
+      "input": {
+        "bytes": 480367,
+        "sha256": "5f754ea59f3735cf9524e076869c2414bf39d66387a33f371ca00775f77f63d8"
+      },
+      "output": {
+        "bytes": 480367,
+        "sha256": "31b59539bc2686c91052a18a172efec561b7745bff01ced6c077db968b03fcc0"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "HIVESYS.INF",
+      "recipe": "patches/rc5/HIVESYS.INF.json",
+      "recipe_sha256": "b29a83d6460ea29cd951560b0528390f72d500df518741c58b24f8a7512b8336",
+      "input": {
+        "bytes": 936679,
+        "sha256": "37c6716739922bbbb58e5374ab6e65e94de335823bda49fa404193542de0c437"
+      },
+      "output": {
+        "bytes": 936749,
+        "sha256": "2ac64ba9062c74c305150065f2b88c6ca4d3730af0b6aefda4634988765a3caa"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "HIVEDEF.INF",
+      "recipe": "patches/rc5/HIVEDEF.INF.json",
+      "recipe_sha256": "f0fc2c30687e16b35764602113ae24f458941428d160a5cd4b4d89e797cac7b9",
+      "input": {
+        "bytes": 154439,
+        "sha256": "00efcf4da1f58f7798b2a48001b1699ade27753698725056f8e0dbb7135e5189"
+      },
+      "output": {
+        "bytes": 154531,
+        "sha256": "edad95877838b3696788128ee1b79e69d981708f32391e260c19fe10ba2ba5a9"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "HIVESFT.INF",
+      "recipe": "patches/rc5/HIVESFT.INF.json",
+      "recipe_sha256": "9c1201a0eb3f12fbff2fb54f36ceee8cb5c7f82831a158d2e2480611d42d8230",
+      "input": {
+        "bytes": 396943,
+        "sha256": "78b8ec33d08eebfccac5ca93491340aa90403c1c83c8ea38ebdc5ad884729bd7"
+      },
+      "output": {
+        "bytes": 396943,
+        "sha256": "78b8ec33d08eebfccac5ca93491340aa90403c1c83c8ea38ebdc5ad884729bd7"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "DOSNET.INF",
+      "recipe": "patches/rc5/DOSNET.INF.json",
+      "recipe_sha256": "8359d30ac3c0269d66194591c78a33366457de506441c2e69753c5645ba4744b",
+      "input": {
+        "bytes": 173587,
+        "sha256": "bebdb5bdaecf849f1790efc36def72d9cc60e87168638d15c619483311d2c038"
+      },
+      "output": {
+        "bytes": 173587,
+        "sha256": "535781228fd279b19d101de527af466564ad39e6ff254ecc4f199a5216bb84a5"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "LAYOUT.INF",
+      "recipe": "patches/rc5/LAYOUT.INF.json",
+      "recipe_sha256": "5fc7a7bd8cbab4543381d69c954cc3cf15d2d27fdfdefbac12fdc8bf42d6cef2",
+      "input": {
+        "bytes": 417419,
+        "sha256": "2ca08490c00cd206b2dcb32a1c24c5294ec294932a23b6cec1d993ca4121398c"
+      },
+      "output": {
+        "bytes": 417419,
+        "sha256": "2ca08490c00cd206b2dcb32a1c24c5294ec294932a23b6cec1d993ca4121398c"
+      },
+      "kind": "unchanged"
+    },
+    {
+      "name": "SETUPLDR.BIN",
+      "recipe": "patches/rc5/SETUPLDR.BIN.json",
+      "recipe_sha256": "835c3ab67e1a6fedf36b9a3689106cbad555289eebdd6c513ae4c63f0cabe628",
+      "input": {
+        "bytes": 260288,
+        "sha256": "73d8cbeb79099dcb413079b9947fad97435401148a6c037878a5dbfa61a47992"
+      },
+      "output": {
+        "bytes": 260288,
+        "sha256": "45d1109621cb2b367da06750b1a156c38dbce9c3fa02ba04ee160107ccbfbb57"
+      },
+      "kind": "modified"
+    },
+    {
+      "name": "WINNT.SIF",
+      "recipe": "patches/rc5/WINNT.SIF.json",
+      "recipe_sha256": "6e74175aaf0c5f3dcb7cad4c8b8f6eb0983cb87ba1d2de53c1e11308ae1f47be",
+      "input": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "output": {
+        "bytes": 216,
+        "sha256": "18441aec729e749d90bd886a1f13a5a74fc2243467a8a7a1210a4de8f39c5db6"
+      },
+      "kind": "generated"
+    },
+    {
+      "name": "CMDLINES.TXT",
+      "recipe": "patches/rc5/CMDLINES.TXT.json",
+      "recipe_sha256": "4a3a81faa05dc6bee57372f2b9db0a3844fc48e7ecf57f91a01b8aa83d5c52aa",
+      "input": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "output": {
+        "bytes": 91,
+        "sha256": "213c67aed889533cb923d14ac50488f862073f6c6b01660e68eede85ea57eacd"
+      },
+      "kind": "generated"
+    },
+    {
+      "name": "XP386.INF",
+      "recipe": "patches/rc5/XP386.INF.json",
+      "recipe_sha256": "9d9a70037197de3368acf5155f2c2d16fdc288578aff2924b8548c91e9ec856d",
+      "input": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "output": {
+        "bytes": 344,
+        "sha256": "56dd0caa1f3117b24ed969b4d8d73d6c16df7ede74ac036a48bc47d195861259"
+      },
+      "kind": "generated"
+    }
+  ]
+}

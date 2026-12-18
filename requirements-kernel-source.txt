@@ -1,0 +1,2 @@
+# Optional offline source-index preparation. No media is downloaded by the tools.
+capstone==5.0.7

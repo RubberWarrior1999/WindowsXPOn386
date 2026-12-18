@@ -1,0 +1,88 @@
+{
+  "format": "xp386-reference-components-v1",
+  "baseline": "v15-classic",
+  "scope": "Ten identity checks for the retained reference components; not a complete build or installation specification",
+  "architecture": "x86",
+  "edition_scope": "Historical XP Professional SP3 laboratory installation",
+  "files": [
+    {
+      "name": "NTOSKRNL.EXE",
+      "output": {
+        "bytes": 11374848,
+        "sha256": "0193419687b634126f965c1480252032469781d0a5d542e155c3f46e6d9b8552"
+      }
+    },
+    {
+      "name": "NTDLL.DLL",
+      "output": {
+        "bytes": 706560,
+        "sha256": "b1e34cbe3f8cbe26f5aa3cf2c46f42c2ec33cb2640c532724134d375beae06f3"
+      }
+    },
+    {
+      "name": "KERNEL32.DLL",
+      "output": {
+        "bytes": 989696,
+        "sha256": "f4ce4ae026c4da40619ec7a846eb65747d84c5ed88a77c425f545fffd53f1973"
+      }
+    },
+    {
+      "name": "HAL.DLL",
+      "output": {
+        "bytes": 105344,
+        "sha256": "77263ad2c7b56ca964f6055a21a303bf7f031794a8ab27d251d9d2888fe5cfba"
+      }
+    },
+    {
+      "name": "KSECDD.SYS",
+      "output": {
+        "bytes": 92288,
+        "sha256": "d97b1d5d4440aca21dbf7ba486fa2dad90401b8ea32f19fff805c21209d8c742"
+      }
+    },
+    {
+      "name": "ADVAPI32.DLL",
+      "output": {
+        "bytes": 617472,
+        "sha256": "a74a22932807583d118cc2442a8e2f84ed89c4dc75bf5a01e64257d2028bb026"
+      }
+    },
+    {
+      "name": "RSAENH.DLL",
+      "output": {
+        "bytes": 208384,
+        "sha256": "eeb1fa90db44c821b371d5f7c323b4f88e843107bba16da2acb124d6a848b257"
+      }
+    },
+    {
+      "name": "FIPS.SYS",
+      "output": {
+        "bytes": 44544,
+        "sha256": "4c94ef009d778be0bdf8f812f026b96f91f641be30aa2531427a5e63dbd280da"
+      }
+    },
+    {
+      "name": "NTLDR",
+      "output": {
+        "bytes": 250048,
+        "sha256": "644335c778eed2c2acb701657fb337cef93bde486650878d3c6ebc2ac4d4a447"
+      }
+    },
+    {
+      "name": "NTDETECT.COM",
+      "output": {
+        "bytes": 47564,
+        "sha256": "8f7186a71684dd114e89cc908ed9400192bc3a47fb288cce4c5c27d0f5d3afa4"
+      }
+    }
+  ],
+  "validation": {
+    "visible_desktop_observed": true,
+    "taskbar_observed": true,
+    "current_Start_responsiveness_verified": false,
+    "fresh_installation_certified": false,
+    "physical_hardware_certified": false,
+    "native_486_Pentium_regression_transferred": false
+  },
+  "public_reconstruction_complete": false
+}

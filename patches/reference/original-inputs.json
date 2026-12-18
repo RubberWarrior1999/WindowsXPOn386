@@ -1,0 +1,197 @@
+{
+  "format": "xp386-original-inputs-v1",
+  "id": "xp-pro-sp3-x86-en-vl-x14-73974",
+  "edition": "Professional",
+  "language": "en",
+  "architecture": "x86",
+  "service_pack": 3,
+  "iso": {
+    "bytes": 617754624,
+    "sha256": "fd8c8d42c1581e8767217fe800bfc0d5649c0ad20d754c927d6c763e446d1927"
+  },
+  "files": [
+    {
+      "name": "NTOSKRNL.EXE",
+      "iso_path": "/I386/NTOSKRNL.EX_",
+      "compressed": true,
+      "container": {
+        "bytes": 1015021,
+        "sha256": "fc84d920bb12e1b911237e2e18c2cbbc32c8a1700f6c49eee49659335b95e269"
+      },
+      "expanded": {
+        "bytes": 2188928,
+        "sha256": "6005a1a1db35481612ef76856a609954990f058bfc42dfa7b0d43402bf3f3dcf"
+      }
+    },
+    {
+      "name": "NTKRNLMP.EXE",
+      "iso_path": "/I386/NTKRNLMP.EX_",
+      "compressed": true,
+      "container": {
+        "bytes": 1045369,
+        "sha256": "96173b55b8a034961d19e89a84cde74b146ae551f5515e8e4387190bd897b94d"
+      },
+      "expanded": {
+        "bytes": 2145280,
+        "sha256": "f086434f85441b9c0245d9f17e2d41718fac810310e244839436554e852a70b8"
+      }
+    },
+    {
+      "name": "NTDLL.DLL",
+      "iso_path": "/I386/NTDLL.DLL",
+      "compressed": false,
+      "container": {
+        "bytes": 706048,
+        "sha256": "ad2d62f604472958c8b3c20df29d9b5f8b7878e7831af8db7c669636e16afb7c"
+      },
+      "expanded": {
+        "bytes": 706048,
+        "sha256": "ad2d62f604472958c8b3c20df29d9b5f8b7878e7831af8db7c669636e16afb7c"
+      }
+    },
+    {
+      "name": "KERNEL32.DLL",
+      "iso_path": "/I386/KERNEL32.DL_",
+      "compressed": true,
+      "container": {
+        "bytes": 312677,
+        "sha256": "dc0e927252784696c95730f966a86d8c3c431acf79e939f601978d6d5fa120f5"
+      },
+      "expanded": {
+        "bytes": 989696,
+        "sha256": "f4ce4ae026c4da40619ec7a846eb65747d84c5ed88a77c425f545fffd53f1973"
+      }
+    },
+    {
+      "name": "HAL.DLL",
+      "iso_path": "/I386/HAL.DL_",
+      "compressed": true,
+      "container": {
+        "bytes": 53248,
+        "sha256": "f8cca6f5d5b2ac10a94be2d0b4ba95fdfea6e1057dea95d8330aad7af660f221"
+      },
+      "expanded": {
+        "bytes": 105344,
+        "sha256": "77263ad2c7b56ca964f6055a21a303bf7f031794a8ab27d251d9d2888fe5cfba"
+      }
+    },
+    {
+      "name": "KSECDD.SYS",
+      "iso_path": "/I386/KSECDD.SYS",
+      "compressed": false,
+      "container": {
+        "bytes": 92288,
+        "sha256": "fe90589415bdb3ba482d3ebe1a87a7bf1429791e8f18bcb66bf8874631cc8b2c"
+      },
+      "expanded": {
+        "bytes": 92288,
+        "sha256": "fe90589415bdb3ba482d3ebe1a87a7bf1429791e8f18bcb66bf8874631cc8b2c"
+      }
+    },
+    {
+      "name": "ADVAPI32.DLL",
+      "iso_path": "/I386/ADVAPI32.DL_",
+      "compressed": true,
+      "container": {
+        "bytes": 332175,
+        "sha256": "f07739b1951a99fecf63ab245a9415ccdf9fa00986c84d278e8743761bec1dab"
+      },
+      "expanded": {
+        "bytes": 617472,
+        "sha256": "700325258ca7a2bc2d7aa6e3176194d21229bea76ea37beae117bbf87ce4ecd4"
+      }
+    },
+    {
+      "name": "RSAENH.DLL",
+      "iso_path": "/I386/RSAENH.DL_",
+      "compressed": true,
+      "container": {
+        "bytes": 97165,
+        "sha256": "417a82cbda311ae570bfde3c1242ac9dfdeba39911f779c398ef9e67b3cbafeb"
+      },
+      "expanded": {
+        "bytes": 208384,
+        "sha256": "eeb1fa90db44c821b371d5f7c323b4f88e843107bba16da2acb124d6a848b257"
+      }
+    },
+    {
+      "name": "FIPS.SYS",
+      "iso_path": "/I386/FIPS.SY_",
+      "compressed": true,
+      "container": {
+        "bytes": 16887,
+        "sha256": "3f7e83c1e0617dc06c77800717e56054d8c61d02383222d1df83cfb7c1761a71"
+      },
+      "expanded": {
+        "bytes": 44544,
+        "sha256": "4c94ef009d778be0bdf8f812f026b96f91f641be30aa2531427a5e63dbd280da"
+      }
+    },
+    {
+      "name": "NTLDR",
+      "iso_path": "/I386/NTLDR",
+      "compressed": false,
+      "container": {
+        "bytes": 250048,
+        "sha256": "644335c778eed2c2acb701657fb337cef93bde486650878d3c6ebc2ac4d4a447"
+      },
+      "expanded": {
+        "bytes": 250048,
+        "sha256": "644335c778eed2c2acb701657fb337cef93bde486650878d3c6ebc2ac4d4a447"
+      }
+    },
+    {
+      "name": "NTDETECT.COM",
+      "iso_path": "/I386/NTDETECT.COM",
+      "compressed": false,
+      "container": {
+        "bytes": 47564,
+        "sha256": "8f7186a71684dd114e89cc908ed9400192bc3a47fb288cce4c5c27d0f5d3afa4"
+      },
+      "expanded": {
+        "bytes": 47564,
+        "sha256": "8f7186a71684dd114e89cc908ed9400192bc3a47fb288cce4c5c27d0f5d3afa4"
+      }
+    },
+    {
+      "name": "HIVESYS.INF",
+      "iso_path": "/I386/HIVESYS.INF",
+      "compressed": false,
+      "container": {
+        "bytes": 936130,
+        "sha256": "b6b59d33a856063c7a8db195b86cf6fa5e44018dccf97b83e73bce0e7c2094bd"
+      },
+      "expanded": {
+        "bytes": 936130,
+        "sha256": "b6b59d33a856063c7a8db195b86cf6fa5e44018dccf97b83e73bce0e7c2094bd"
+      }
+    },
+    {
+      "name": "TXTSETUP.SIF",
+      "iso_path": "/I386/TXTSETUP.SIF",
+      "compressed": false,
+      "container": {
+        "bytes": 480367,
+        "sha256": "5f754ea59f3735cf9524e076869c2414bf39d66387a33f371ca00775f77f63d8"
+      },
+      "expanded": {
+        "bytes": 480367,
+        "sha256": "5f754ea59f3735cf9524e076869c2414bf39d66387a33f371ca00775f77f63d8"
+      }
+    },
+    {
+      "name": "SETUPLDR.BIN",
+      "iso_path": "/I386/SETUPLDR.BIN",
+      "compressed": false,
+      "container": {
+        "bytes": 260288,
+        "sha256": "7d9951a0007f378d01f04c01141d6bd111fd4f4d0b3f1c76f05f5438c7121ddc"
+      },
+      "expanded": {
+        "bytes": 260288,
+        "sha256": "7d9951a0007f378d01f04c01141d6bd111fd4f4d0b3f1c76f05f5438c7121ddc"
+      }
+    }
+  ],
+  "scope": "Input identity facts only. Component transformations are documented separately; Home and other editions require separate profiles."
+}

@@ -1,0 +1,123 @@
+{
+  "format": "xp386-setup-placement-1",
+  "base_iso_sha256": "17534a19e9c15938f660ccbc23f8695554edc90640846d59f030cc05a509dd00",
+  "target_iso_reference_sha256": "653308179752b437e1d0e61facd8e31b48c9ab9b00bcc7128cde0bdb6a599ffc",
+  "placements": {
+    "NTDLL.DLL": [
+      "/I386/NTDLL.DLL",
+      "/I386/SYSTEM32/NTDLL.DLL"
+    ],
+    "HAL.DLL": [
+      "/I386/HAL.DL_"
+    ],
+    "WIN32K.SYS": [
+      "/I386/WIN32K.SY_"
+    ],
+    "ADVAPI32.DLL": [
+      "/I386/ADVAPI32.DL_"
+    ],
+    "CRYPT32.DLL": [
+      "/I386/CRYPT32.DL_"
+    ],
+    "WINTRUST.DLL": [
+      "/I386/WINTRUST.DL_"
+    ],
+    "SAMLIB.DLL": [
+      "/I386/SAMLIB.DL_"
+    ],
+    "KSECDD.SYS": [
+      "/I386/KSECDD.SYS"
+    ],
+    "RSAENH.DLL": [
+      "/I386/RSAENH.DL_"
+    ],
+    "FIPS.SYS": [
+      "/I386/FIPS.SY_"
+    ],
+    "INPORT.SYS": [],
+    "SERMOUSE.SYS": [],
+    "KERNEL32.DLL": [
+      "/I386/KERNEL32.DL_"
+    ],
+    "NTLDR": [
+      "/I386/NTLDR"
+    ],
+    "NTDETECT.COM": [
+      "/I386/NTDETECT.COM"
+    ],
+    "NTOSKRNL.EXE": [
+      "/I386/NTOSKRNL.EXE",
+      "/I386/SP3.CAB!ntoskrnl.exe"
+    ],
+    "NTKRNLMP.EXE": [
+      "/I386/NTKRNLMP.EXE",
+      "/I386/SP3.CAB!ntkrnlmp.exe"
+    ],
+    "DMIO.SYS": [
+      "/I386/DMIO.SY_"
+    ],
+    "FASTFAT.SYS": [
+      "/I386/FASTFAT.SY_"
+    ],
+    "SCSIPORT.SYS": [
+      "/I386/SCSIPORT.SY_",
+      "/I386/SP3.CAB!scsiport.sys"
+    ],
+    "NDIS.SYS": [
+      "/I386/NDIS.SY_"
+    ],
+    "RASL2TP.SYS": [
+      "/I386/RASL2TP.SY_"
+    ],
+    "PSCHED.SYS": [
+      "/I386/PSCHED.SY_"
+    ],
+    "TXTSETUP.SIF": [
+      "/I386/TXTSETUP.SIF"
+    ],
+    "HIVESYS.INF": [
+      "/I386/HIVESYS.INF"
+    ],
+    "HIVEDEF.INF": [
+      "/I386/HIVEDEF.INF"
+    ],
+    "HIVESFT.INF": [
+      "/I386/HIVESFT.INF"
+    ],
+    "DOSNET.INF": [
+      "/I386/DOSNET.INF"
+    ],
+    "LAYOUT.INF": [
+      "/I386/LAYOUT.INF"
+    ],
+    "SETUPLDR.BIN": [
+      "/I386/SETUPLDR.BIN"
+    ],
+    "WINNT.SIF": [
+      "/I386/WINNT.SIF"
+    ],
+    "CMDLINES.TXT": [
+      "/$OEM$/CMDLINES.TXT"
+    ],
+    "XP386.INF": [
+      "/$OEM$/XP386.INF"
+    ]
+  },
+  "remove": [
+    "/I386/NTOSKRNL.EX_",
+    "/I386/NTKRNLMP.EX_"
+  ],
+  "unchanged_in_driver_cab": [
+    "INPORT.SYS",
+    "SERMOUSE.SYS"
+  ],
+  "notes": [
+    "Names ending in underscore require CAB compression, not renaming.",
+    "Update every listed direct copy and cabinet member. Preserve all other cabinet members.",
+    "Full ISO byte identity is not promised; CAB timestamps and ISO layout are separate from component identity."
+  ],
+  "accepted_base_iso_sha256": [
+    "17534a19e9c15938f660ccbc23f8695554edc90640846d59f030cc05a509dd00",
+    "87d440c68e71f44600520f7819d815c9562910691a61874ef2c1d76aae342439"
+  ]
+}

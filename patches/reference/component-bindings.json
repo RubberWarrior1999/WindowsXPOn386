@@ -1,0 +1,92 @@
+{
+  "format": "xp386-v15-component-bindings-v1",
+  "scope": "Minimal guarded original-image facts; not historical operational manifests",
+  "components": {
+    "ADVAPI32.DLL": {
+      "input": {
+        "bytes": 617472,
+        "sha256": "700325258ca7a2bc2d7aa6e3176194d21229bea76ea37beae117bbf87ce4ecd4"
+      },
+      "bswap": {
+        "spans": [
+          {
+            "role": "block16",
+            "rva": 186155,
+            "bytes": 24,
+            "sha256": "0dc09c2aba8ca8553068285bd5667cd92a307fb90e252f0f133a51d6fd04faab"
+          },
+          {
+            "role": "load_bswap_esi",
+            "rva": 176841,
+            "bytes": 5,
+            "sha256": "25a2c6a01dafffc41a08918ea005928c2ded1f176837deaaa0b814dc8369abeb"
+          },
+          {
+            "role": "helper_space",
+            "rva": 480572,
+            "bytes": 20,
+            "sha256": "de47c9b27eb8d300dbb5f2c353e632c393262cf06340c4fa7f1b40c4cbd36f90"
+          }
+        ],
+        "helper_section": ".text",
+        "original_virtual_size": 476473,
+        "new_virtual_size": 476496
+      },
+      "reference": {
+        "bytes": 617472,
+        "sha256": "a74a22932807583d118cc2442a8e2f84ed89c4dc75bf5a01e64257d2028bb026"
+      }
+    },
+    "KSECDD.SYS": {
+      "input": {
+        "bytes": 92288,
+        "sha256": "fe90589415bdb3ba482d3ebe1a87a7bf1429791e8f18bcb66bf8874631cc8b2c"
+      },
+      "bswap": {
+        "spans": [
+          {
+            "role": "block16",
+            "rva": 66014,
+            "bytes": 24,
+            "sha256": "0dc09c2aba8ca8553068285bd5667cd92a307fb90e252f0f133a51d6fd04faab"
+          },
+          {
+            "role": "load_bswap_esi",
+            "rva": 73717,
+            "bytes": 5,
+            "sha256": "25a2c6a01dafffc41a08918ea005928c2ded1f176837deaaa0b814dc8369abeb"
+          },
+          {
+            "role": "helper_space",
+            "rva": 84144,
+            "bytes": 20,
+            "sha256": "de47c9b27eb8d300dbb5f2c353e632c393262cf06340c4fa7f1b40c4cbd36f90"
+          }
+        ],
+        "helper_section": "PAGEMSG",
+        "original_virtual_size": 43440,
+        "new_virtual_size": 43460
+      },
+      "reference": {
+        "bytes": 92288,
+        "sha256": "d97b1d5d4440aca21dbf7ba486fa2dad90401b8ea32f19fff805c21209d8c742"
+      },
+      "cpuid_fallbacks": [
+        {
+          "rva": 37613,
+          "bytes": 5,
+          "sha256": "fb79ec58fa09ba3d409b5e5be61d4e70b7d6b4453853a0406aa2dc159b9c2712",
+          "destination": 37679,
+          "zero_result": false
+        },
+        {
+          "rva": 57972,
+          "bytes": 8,
+          "sha256": "235ada9f39720cd121e3854f188ac95fba6bfd180130b7ad7009af0b0e627b8c",
+          "destination": 58102,
+          "zero_result": true
+        }
+      ]
+    }
+  }
+}

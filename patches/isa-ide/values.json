@@ -1,0 +1,44 @@
+{
+  "marker": "ISA486_BOOT_FIX",
+  "scope": "Five-value historical AddReg delta for the installed-hive template SYSTEM/CurrentControlSet. Not a host-registry import or a universal ISA compatibility certificate.",
+  "values": [
+    {
+      "key": "Control/CriticalDeviceDatabase/*pnp0a00",
+      "name": "Service",
+      "type": "REG_SZ",
+      "value": "isapnp"
+    },
+    {
+      "key": "Control/CriticalDeviceDatabase/*pnp0a00",
+      "name": "ClassGUID",
+      "type": "REG_SZ",
+      "value": "{4D36E97D-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "Services/isapnp",
+      "name": "Start",
+      "type": "REG_DWORD",
+      "value": 0
+    },
+    {
+      "key": "Services/atapi",
+      "name": "Start",
+      "type": "REG_DWORD",
+      "value": 0
+    },
+    {
+      "key": "Services/atapi/Parameters",
+      "name": "LegacyDetection",
+      "type": "REG_DWORD",
+      "value": 1
+    }
+  ],
+  "preserve": [
+    "Existing PCI binding",
+    "Original INF bytes outside the added block",
+    "Original ATAPI.SYS, ISAPNP.SYS and HAL for this ISA delta",
+    "CPUID/CX8 binary changes belonging to the selected edition"
+  ],
+  "reference": "lab/xp486-cpuid/documentation/XP_486_Experiment_Report_EN.md section14",
+  "native_XP_installation_certified": false
+}

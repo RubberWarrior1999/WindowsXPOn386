@@ -1,0 +1,22 @@
+{
+  "SETUPLDR.BIN": {
+    "input": "b032c29d0072275b5f2fc6a6ea19b5bb0001596bc50669f4f75f14b550a879a4",
+    "output": "83b52d4d1586c4b00473fe2e0d49064eca5361d41ce9e6fd32abb1989b5061c2"
+  },
+  "NTOSKRNL.EXE": {
+    "input": "10a03439c25407d249c3b566badec7d6b84d16f7495967df39d9e496e417fd94",
+    "output": "b0fdbf3edbf6797e790ad7f6dcc0101a15200acac4b35e0be6af93cd9a8df56a"
+  },
+  "ADVAPI32.DLL": {
+    "input": "844be11e14ec628503bfbccad31f0323e7eeb3a84a9a5c26a0d188f009284d8e",
+    "output": "d8a76c7596b4e2723bc2bd272eca9f5ed89a192b0719eef42e25585483222e9c"
+  },
+  "KSECDD.SYS": {
+    "input": "45e6eb8d0bcd307394f890a623f7f11c5775b8e6e22d2a64f9580763c770cf94",
+    "output": "4c0336da143e84ef1b15d1bfff2fb29c8e3372b35b5687f28b4b05bf63fb03b2"
+  },
+  "NTDLL.DLL": {
+    "input": "9ac8404a19eb0ad0caaa3c7318eecf5732a4a3c4ad24a28be0b5229fce464464",
+    "output": "891271f4883ea025a46ef699b6c254eab6c8e95242eaeb98d96c3fc10826ef7b"
+  }
+}

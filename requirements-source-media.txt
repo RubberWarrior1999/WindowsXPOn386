@@ -1,0 +1,2 @@
+# Optional: reading the user's original ISO, not needed for synthetic banks.
+pycdlib==1.21.0

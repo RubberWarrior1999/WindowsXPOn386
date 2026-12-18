@@ -1,0 +1,14 @@
+{
+  "format": "xp386-project-baseline-v1",
+  "active_baseline": "v15-classic",
+  "catalog": "patches/reference/reference.json",
+  "role": "desktop-confirmed development reference",
+  "public_reconstruction_complete": false,
+  "historical_alternatives": [
+    {
+      "id": "rc5",
+      "catalog": "patches/rc5/catalog.json",
+      "role": "retained experimental reconstruction target"
+    }
+  ]
+}
